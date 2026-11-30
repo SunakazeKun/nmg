@@ -8,7 +8,6 @@ regional versions of SMG2.
 
 ## To-dos
 - Review Italian localization (``EuItalian``)
-- Review Japanese localization (``JpJapanese``)
 - Dutch localization (``EuDutch``)
 - Simplified Chinese localization (``CnSimpChinese``)
 - Brazilian Portuguese localization (``UsPortuguese``)
