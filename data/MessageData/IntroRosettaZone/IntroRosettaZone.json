@@ -125,13 +125,13 @@
       "UsPortuguese": null,
       "JpJapanese": [
         "お[ruby:帰;かえ]りなさい・・・ [player:0] [delay:45]",
-        "[color:red]新[ruby:たなる銀;ネオギャラクシー]河[defcolor]へ[ruby:旅立;たびだ]つ[ruby:準備;じゅんび]は[ruby:整;ととの]いましたか？[pagebreak]",
+        "[color:red]新[ruby:たなる銀;ネオギャラクシー]河[defcolor]へ[ruby:旅立;たびだ]つ[ruby:準備;じゅんび]は[ruby:整;ととの]いましたか?[pagebreak]",
         "わたしの[ruby:後;うし]ろに[ruby:見;み]えるのは ",
         "[icon:launch_star][color:yellow]スターリング[defcolor]です・・・[pagebreak]",
         "さて、[ruby:出発;しゅっぱつ]の[ruby:前;まえ]に・・・",
         "[delay:30]いくつかお[ruby:聞;き]きしたいことがあります・・・[pagebreak]",
         "[icon:mario][color:red]マリオ[defcolor]と[icon:luigi][color:green]ルイージ[defcolor]、 どちらでプレイ",
-        "されますか？[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
+        "されますか?[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
       ],
       "KrKorean": [
         "[player:0]님, 어서 오세요... [color:red]새로운 은하계[defcolor]로",
@@ -285,7 +285,7 @@
         "ステージ[ruby:内;ない]での[ruby:最大;さいだい]ライフが1となります[pagebreak]",
         "また、[icon:checkpoint_flag][color:blue][ruby:中間;ちゅうかん]ポイント[defcolor]もなくなります[pagebreak]",
         "[color:blue]ノーマル[defcolor]、 [color:red]ハード[defcolor]のどちらのモードで",
-        "プレイしますか？[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
+        "プレイしますか?[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
       ],
       "KrKorean": [
         "[color:red]데스[defcolor] 모드로 플레이할 수도 있습니다. ",
@@ -489,7 +489,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[ruby:設定;せってい]を[ruby:変更;へんこう]しますか？"
+        "[ruby:設定;せってい]を[ruby:変更;へんこう]しますか?"
       ],
       "KrKorean": [
         "설정을 변경하실건가요?"
@@ -559,7 +559,7 @@
       "UsPortuguese": null,
       "JpJapanese": [
         "[icon:mario][color:red]マリオ[defcolor]と[icon:luigi][color:green]ルイージ[defcolor]、 どちらでプレイ",
-        "されますか？[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
+        "されますか?[color:gray] (いま: [defcolor][stringvar:0;0;0x00000000][color:gray])[defcolor]"
       ],
       "KrKorean": [
         "[icon:mario][color:red]마리오[defcolor]와 [icon:luigi][color:green]루이지[defcolor] 중 ",

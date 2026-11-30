@@ -52,7 +52,7 @@
       "UsPortuguese": null,
       "JpJapanese": [
         "はいはい、[color:blue][ruby:MAP;マップ][defcolor]で・・・[delay:60]",
-        "[size:large]なんじゃと？！[size:normal][delay:60] [sound:SE_SV_BUTLER_TALK_WORRIED][color:blue][ruby:MAP;マップ][defcolor]はどこへ[ruby:行;い]った？！"
+        "[size:large]なんじゃと?![size:normal][delay:60] [sound:SE_SV_BUTLER_TALK_WORRIED][color:blue][ruby:MAP;マップ][defcolor]はどこへ[ruby:行;い]った?!"
       ],
       "KrKorean": [
         "네! 맵을 보신-[delay:30]-[delay:30]",
@@ -107,8 +107,8 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "なんでドア[ruby:閉;し]まってんねん！",
-        " [ruby:中;なか]に[ruby:入;はい]られへんやないか！"
+        "なんでドア[ruby:閉;し]まってんねん!",
+        " [ruby:中;なか]に[ruby:入;はい]られへんやないか!"
       ],
       "KrKorean": [
         "문 열어! 나도 들여보내 줘!"
@@ -170,7 +170,7 @@
         "está prontinha!"
       ],
       "JpJapanese": [
-        "[color:red]キノコ[ruby:船;せん][defcolor]が [ruby:完成;かんせい]しました～！"
+        "[color:red]キノコ[ruby:船;せん][defcolor]が [ruby:完成;かんせい]しました～!"
       ],
       "KrKorean": [
         "[color:red]버섯호[defcolor]가 완성됐어요~!"
@@ -238,7 +238,7 @@
       ],
       "JpJapanese": [
         "あの[color:green]チコ[defcolor]さん[ruby:達;たち]の [ruby:言;い]ってる[ruby:事;こと]が",
-        "[ruby:難;むずか]しくて よく[ruby:分;わ]かりません！"
+        "[ruby:難;むずか]しくて よく[ruby:分;わ]かりません!"
       ],
       "KrKorean": [
         "저 [color:green]치코[defcolor]님들이 무슨 말씀을 하는 건지",
@@ -309,8 +309,8 @@
       "UsPortuguese": null,
       "JpJapanese": [
         "[color:red][ruby:少林;しょうりん]サッカー[defcolor]を",
-        "[ruby:見;み]たことありますか？[pagebreak]",
-        "[ruby:名作;めいさく]だと思いませんか？！"
+        "[ruby:見;み]たことありますか?[pagebreak]",
+        "[ruby:名作;めいさく]だと思いませんか?!"
       ],
       "KrKorean": [
         "[color:red]거침없이 하이킥[defcolor] 보셨어요?",
@@ -783,7 +783,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[icon:purple_coin][color:purple]パープルコイン[defcolor]を100[ruby:枚;まい][ruby:集;あつ]めちゃお～！"
+        "[icon:purple_coin][color:purple]パープルコイン[defcolor]を100[ruby:枚;まい][ruby:集;あつ]めちゃお～!"
       ],
       "KrKorean": [
         "[color:purple]100[defcolor]개의 [icon:purple_coin]을 모두 모아줘!"
@@ -1273,7 +1273,7 @@
         "Este é o [color:blue]portão[defcolor]!"
       ],
       "JpJapanese": [
-        "[color:blue][ruby:子供;こども][ruby:部屋;べや][defcolor]なら ここで～す！"
+        "[color:blue][ruby:子供;こども][ruby:部屋;べや][defcolor]なら ここで～す!"
       ],
       "KrKorean": [
         "[color:blue]아이방[defcolor]은 여기예요~!"
@@ -1333,7 +1333,7 @@
         "Aqui fica a [color:blue]Biblioteca [defcolor]da mamãe!"
       ],
       "JpJapanese": [
-        "ママの[color:blue][ruby:書斎;しょさい][defcolor]は こちら～！"
+        "ママの[color:blue][ruby:書斎;しょさい][defcolor]は こちら～!"
       ],
       "KrKorean": [
         "엄마의 [color:blue]서재[defcolor]는 이쪽~!"
@@ -1517,7 +1517,8 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[color:red]チャレンジギャラクシー[defcolor]を[color:red]チャレンジ[defcolor]たらしめるのは、その[ruby:難易度;なんいど]・・・"
+        "[color:red]チャレンジギャラクシー[defcolor]を[color:red]チャレンジ[defcolor]",
+        "たらしめるのは、その[ruby:難易度;なんいど]・・・"
       ],
       "KrKorean": [
         "[color:red]챌린지 갤럭시[defcolor]는 정말 어려워!"
@@ -2420,7 +2421,7 @@
         "[color:blue]Observatório [defcolor]com a mamãe!"
       ],
       "JpJapanese": [
-        "[ruby:私;わたし]たちはこの[color:blue][ruby:天文台;てんもんだい][defcolor]でママと[ruby:暮;く]らしてるの！"
+        "[ruby:私;わたし]たちはこの[color:blue][ruby:天文台;てんもんだい][defcolor]でママと[ruby:暮;く]らしてるの!"
       ],
       "KrKorean": [
         "[color:blue]천문대[defcolor]는 엄마와 우리들의 집!"
@@ -2664,7 +2665,7 @@
         "[defcolor]está acima de nós!"
       ],
       "JpJapanese": [
-        "この[ruby:上;うえ]は[color:blue]マシンルーム[defcolor]です！"
+        "この[ruby:上;うえ]は[color:blue]マシンルーム[defcolor]です!"
       ],
       "KrKorean": [
         "이 위는 [color:blue]머신룸[defcolor]입니다!"
@@ -2800,8 +2801,8 @@
         "travessos[defcolor], é só falar comigo!"
       ],
       "JpJapanese": [
-        "プルリン♪ プルリン♪[delay:30] [color:red]いたずらコメット[defcolor]の[ruby:事;こと]なら、",
-        "ボクに オ ・ マ ・ カ ・ セ ！"
+        "プルリン♪ プルリン♪[delay:30] [color:red]いたずらコメット[defcolor]の[ruby:事;こと]",
+        "なら、ボクに オ ・ マ ・ カ ・ セ !"
       ],
       "KrKorean": [
         "탱글♪ 탱글♪[delay:30] [color:red]장난꾸러기 혜성[defcolor]에 대해서라면",

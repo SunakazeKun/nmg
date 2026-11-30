@@ -26,20 +26,20 @@ MESSAGE_DATA_PATH = Path("data/MessageData")
 FONT_PATH = Path("data/Font")
 FONT_NAME = "MessageFont26"
 TAG_PATTERNS = [
-    re.compile(r'\[defcolor.*?]'),
-    re.compile(r'\[color.*?]'),
-    re.compile(r'\[delay.*?]'),
-    re.compile(r'\[pagebreak.*?]'),
-    re.compile(r'\[ycenter.*?]'),
-    re.compile(r'\[xcenter.*?]'),
-    re.compile(r'\[sound.*?]'),
-    re.compile(r'\[icon.*?]'),
-    re.compile(r'\[size.*?]'),
-    re.compile(r'\[player.*?]'),
-    re.compile(r'\[intvar.*?]'),
-    re.compile(r'\[stringvar.*?]'),
-    re.compile(r'\[race.*?]'),
-    re.compile(r'\[numberfont.*?]'),
+    re.compile(r'\[defcolor\S*?]'),
+    re.compile(r'\[color\S*?]'),
+    re.compile(r'\[delay\S*?]'),
+    re.compile(r'\[pagebreak\S*?]'),
+    re.compile(r'\[ycenter\S*?]'),
+    re.compile(r'\[xcenter\S*?]'),
+    re.compile(r'\[sound\S*?]'),
+    re.compile(r'\[icon\S*?]'),
+    re.compile(r'\[size\S*?]'),
+    re.compile(r'\[player\S*?]'),
+    re.compile(r'\[intvar\S*?]'),
+    re.compile(r'\[stringvar\S*?]'),
+    re.compile(r'\[race\S*?]'),
+    re.compile(r'\[numberfont\S*?]'),
 ]
 
 

@@ -86,12 +86,12 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[size:large]あ～～～！[pagebreak]",
-        "[size:normal][player:0]さんじゃないですか！[pagebreak]",
-        "ワタシは [color:red]キノピオ[ruby:隊長;たいちょう][defcolor]！[pagebreak]",
+        "[size:large]あ～～～![pagebreak]",
+        "[size:normal][player:0]さんじゃないですか![pagebreak]",
+        "ワタシは [color:red]キノピオ[ruby:隊長;たいちょう][defcolor]![pagebreak]",
         "[ruby:我々;われわれ]も[color:red][ruby:新たなる銀河;ネオギャラクシー][defcolor]を[ruby:探;さが]していたら",
-        "この[color:blue][ruby:洞窟;どうくつ][defcolor]に行きついたんですよ！[pagebreak]",
-        "ワタシ・・・ワクワクが[ruby:止;と]まりません！"
+        "この[color:blue][ruby:洞窟;どうくつ][defcolor]に行きついたんですよ![pagebreak]",
+        "ワタシ・・・ワクワクが[ruby:止;と]まりません!"
       ],
       "KrKorean": [
         "[size:large]우와![pagebreak]",
@@ -156,7 +156,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[size:large]うわ～～っ！ [size:normal][color:red][ruby:幽霊船;ゆうれいせん][defcolor]です！"
+        "[size:large]うわ～～っ! [size:normal][color:red][ruby:幽霊船;ゆうれいせん][defcolor]です!"
       ],
       "KrKorean": [
         "[size:large]우와![size:normal] 유령선이다!"
@@ -209,7 +209,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[icon:purple_coin][color:purple]パープルコイン[defcolor]はどこだー！"
+        "[icon:purple_coin][color:purple]パープルコイン[defcolor]はどこだー!"
       ],
       "KrKorean": [
         "[icon:purple_coin]을 찾고 있어요!"
@@ -262,7 +262,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "ひぃ～～！　どうしてこんな[ruby:怖;こわ]いところに…"
+        "ひぃ～～!　どうしてこんな[ruby:怖;こわ]いところに…"
       ],
       "KrKorean": [
         "으아악! 여기 무서워!"
@@ -421,7 +421,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[icon:a_button]でスイスイ [color:blue][ruby:泳;およ]ごう！[color:black][color:red][defcolor]"
+        "[icon:a_button]でスイスイ [color:blue][ruby:泳;およ]ごう![color:black][color:red][defcolor]"
       ],
       "KrKorean": [
         "[icon:a_button]을 눌러 [color:red]수영[defcolor]할 수 있어."
@@ -480,7 +480,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[icon:analog_stick]スティックを [color:blue][ruby:前;まえ]に[defcolor][ruby:倒;たお]すと [color:red][ruby:下向;したむ]きにおよげるぜ[color:black]！[color:red][defcolor]"
+        "[icon:analog_stick]スティックを [color:blue][ruby:前;まえ]に[defcolor][ruby:倒;たお]すと [color:red][ruby:下向;したむ]きにおよげるぜ[color:black]![color:red][defcolor]"
       ],
       "KrKorean": [
         "[icon:analog_stick]을 [color:blue]앞으로[defcolor] 기울여 [color:red]아래로 헤엄쳐 봐.[defcolor]."
@@ -533,7 +533,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[icon:z_button]で[color:blue]もぐる[color:black]！[color:red][defcolor]"
+        "[icon:z_button]で[color:blue]もぐる[color:black]![color:red][defcolor]"
       ],
       "KrKorean": [
         "[icon:z_button]을 눌러 [color:red]잠수[defcolor]해봐."
@@ -640,7 +640,7 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "[color:blue][ruby:空気;くうき][ruby:減;へ]ったら [defcolor][color:red]アワ[defcolor] で[ruby:回復;かいふく]！"
+        "[color:blue][ruby:空気;くうき][ruby:減;へ]ったら [defcolor][color:red]アワ[defcolor] で[ruby:回復;かいふく]!"
       ],
       "KrKorean": [
         "[color:red]공기방울[defcolor]을 먹으면 공기를",
@@ -722,7 +722,7 @@
       "UsPortuguese": null,
       "JpJapanese": [
         "キミは[color:blue][ruby:水泳教室;すいえいきょうしつ][defcolor]の[color:red][ruby:卒業試験;そつぎょうしけん][defcolor]を[ruby:受;う]けにきたのかい?[pagebreak]",
-        "[ruby:試験;しけん]は[icon:silver_star][color:red]シルバースター[ruby:集;あつ]め[defcolor]！ [pagebreak]",
+        "[ruby:試験;しけん]は[icon:silver_star][color:red]シルバースター[ruby:集;あつ]め[defcolor]! [pagebreak]",
         "[icon:silver_star][color:gray]シルバースター[defcolor]をぜんぶ[ruby:集;あつ]めよう!"
       ],
       "KrKorean": [
@@ -843,8 +843,8 @@
       ],
       "UsPortuguese": null,
       "JpJapanese": [
-        "おめでとう！",
-        "キミは[ruby:合格;ごうかく]だ！"
+        "おめでとう!",
+        "キミは[ruby:合格;ごうかく]だ!"
       ],
       "KrKorean": [
         "축하해!",
