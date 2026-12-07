@@ -11,7 +11,7 @@
 - **Galactic Garden Galaxy**: Slightly adjusted some camera parameters and areas.
 - **Gloomy Galleon Galaxy**: Added two extra Red Koopa Shells in the Galaxy's underwater portion.
 - **Gloomy Galleon Galaxy**: Added another Cheep Cheep on the water surface.
-- **Turnlog Galaxy**: Hit nails are no longer reset upon after the level is restarted.
+- **Turnlog Galaxy**: Hit nails are no longer reset after the level is restarted.
 - Spinecones now break Koopa Shells upon contact.
 
 ### Bugfixes
