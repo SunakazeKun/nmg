@@ -13,6 +13,7 @@
 - **Gloomy Galleon Galaxy**: Added another Cheep Cheep on the water surface.
 - **Turnlog Galaxy**: Hit nails are no longer reset after the level is restarted.
 - Spinecones now break Koopa Shells upon contact.
+- The Japanese translation has been revised.
 
 ### Bugfixes
 - Lighting data actually gets loaded now.

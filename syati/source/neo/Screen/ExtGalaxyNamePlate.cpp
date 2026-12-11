@@ -10,11 +10,11 @@
 
 namespace {
 #if defined(SB4J)
-    kmWrite32(0x806F32E0, 'yNa\0');
-    kmWrite32(0x806F32E4, '\0\0\0\0');
+    kmWrite32(0x806F32E4, 'yNa\0');
+    kmWrite32(0x806F32E8, '\0\0\0\0');
     
-    kmWrite32(0x806F32F0, 'yNaU');
-    kmWrite32(0x806F32F4, '\0\0\0\0');
+    kmWrite32(0x806F32F4, 'yNaU');
+    kmWrite32(0x806F32F8, '\0\0\0\0');
 #elif defined(SB4E)
     kmWrite32(0x806F3B04, 'yNa\0');
     kmWrite32(0x806F3B08, '\0\0\0\0');
